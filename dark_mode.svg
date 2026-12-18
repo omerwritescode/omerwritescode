@@ -125,11 +125,11 @@
     
     <!-- Repos -->
     <text x="0" y="440" class="label">Repos:</text>
-    <text x="220" y="440" class="value">17</text>
+    <text x="220" y="440" class="value">11</text>
     
     <!-- Stars -->
     <text x="0" y="465" class="label">Stars:</text>
-    <text x="220" y="465" class="value">74</text>
+    <text x="220" y="465" class="value">84</text>
     
     <!-- Commits -->
     <text x="0" y="490" class="label">Commits:</text>
